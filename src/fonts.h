@@ -64,7 +64,7 @@ u8g2_font_pxplustandynewtv_t_all    - https://github.com/olikraus/u8g2/wiki/fntg
 // https://github.com/olikraus/u8g2/wiki/fntlistallplain#u8g2-font-names
 
 // array of available U8G2 fonts
-static constexpr std::array<const uint8_t*, 21> fonts = {
+static constexpr std::array<const uint8_t*, 25> fonts = {
   u8g2_font_5x8_t_cyrillic,
   u8g2_font_guildenstern_nbp_t_all,
   u8g2_font_pxplusibmvga9_t_all,
@@ -74,18 +74,22 @@ static constexpr std::array<const uint8_t*, 21> fonts = {
   u8g2_font_doomalpha04_tr,
   u8g2_font_greenbloodserif2_tr,
   u8g2_font_freedoomr25_tn,
-  u8g2_font_logisoso20_tn,
+  u8g2_font_logisoso32_tn,
   u8g2_font_logisoso42_tn,
-  u8g2_font_mystery_quest_32_tn,
-  u8g2_font_mystery_quest_48_tn,
+  u8g2_font_luBIS24_tn,
+  u8g2_font_mystery_quest_36_tn,
   u8g2_font_maniac_tn,
-  u8g2_font_lucasarts_scumm_subtitle_o_tn,
+  u8g2_font_lucasarts_scumm_subtitle_o_tr,
   u8g2_font_bubble_tn,
   u8g2_font_moosenooks_tr,
   u8g2_font_osr29_tn,
-  u8g2_font_osb21_tn,
+  u8g2_font_ncenB24_tn,
   u8g2_font_osb29_tn,
-  u8g2_font_pxplustandynewtv_t_all
+  u8g2_font_pxplustandynewtv_t_all,
+  u8g2_font_tenfatguys_tr,
+  u8g2_font_ncenB12_tr,
+  u8g2_font_lubBI12_tr,
+  u8g2_font_logisoso20_tn
 };
 
 // array of available Adafruit fonts
