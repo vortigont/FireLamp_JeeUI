@@ -458,7 +458,8 @@ public:
     bool status() const { return _status; };
 
     /**
-     * @brief Set the Luma Curve value for the current effect configuration
+     * @brief Set Luma Curve value for the current running effect
+     * value is saved to the effect's configuration
      * 
      * @param c luma curve enum
      */

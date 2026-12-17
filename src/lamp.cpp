@@ -234,7 +234,8 @@ void Lamp::setBrightnessScale(uint8_t scale){
 void Lamp::setLumaCurve(luma::curve c){
   if (c == _curve) return;
   _curve = c;
-  setBrightness(getBrightness(), fade_t::off);    // switch to the adjusted brightness level
+  effwrkr.setLumaCurve(c);
+  setBrightness(getBrightness(), fade_t::off);    // switch to current brightness adjusted with new curve value
 };
 
 void Lamp::gradualFade(evt::gradual_fade_t arg){

@@ -73,10 +73,9 @@ void getset_brightness(Interface *interf, JsonVariantConst data, const char* act
  * 
  */
 void set_lcurve(Interface *interf, JsonVariantConst data, const char* action){
-    if (!data.isNull()){
-        auto c = static_cast<luma::curve>(data[A_dev_lcurve].as<int>());
+    if (data.is<int>()){
+        auto c = static_cast<luma::curve>(data.as<int>());
         myLamp.setLumaCurve(c);
-        myLamp.effwrkr.setLumaCurve(c);
     }
     // publishing will be taken care by event listening fuction and getset_brightness
 }
